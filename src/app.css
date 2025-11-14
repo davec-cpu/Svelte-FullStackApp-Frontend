@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+.custom-input{
+    @apply border-1 border-amber-800 rounded-sm ml-4;
+}
+
+.input-group{
+    @apply mt-2;
+}
